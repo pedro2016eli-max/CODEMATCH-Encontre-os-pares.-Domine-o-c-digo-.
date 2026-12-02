@@ -19,7 +19,7 @@ let pontos = [0, 0];
 let tempoVirada = null;
 
 cartas.forEach(carta => {
-    carta.querySelector('img').src = 'img/' + imagens[Number(carta.dataset.par) - 1];
+   carta.querySelector('img').src = 'Imagens/' + imagens[Number(carta.dataset.par) - 1];
     carta.addEventListener('click', virarCarta);
 });
 
