@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <title>Jogo da Memória para 2 Jogadores</title>
+
+  <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+  <main class="app">
+
+    <header class="topo">
+      <h1>Jogo da Memória</h1>
+    </header>
+
+    <p id="mensagem-vez" class="mensagem-vez">Vez do Jogador 1</p>
+
+    <section class="jogo">
+
+      <div id="painel-1" class="placar placar-1 ativo">
+        <h2 class="placar-nome">Jogador 1</h2>
+        <p class="placar-pontos" id="pontos-1">0</p>
+      </div>
+
+      
+      <div id="tabuleiro" class="tabuleiro">
+        <button class="carta" data-par="1" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/c_nitido.png" alt="Foto 1"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="1" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/c_nitido.png" alt="Foto 1"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="2" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/html5_nitido.png" alt="Foto 2"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="2" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/html5_nitido.png" alt="Foto 2"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="3" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto3.jpg" alt="Foto 3"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="3" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto3.jpg" alt="Foto 3"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="4" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto4.jpg" alt="Foto 4"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="4" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto4.jpg" alt="Foto 4"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="5" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto5.jpg" alt="Foto 5"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="5" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto5.jpg" alt="Foto 5"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="6" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto6.jpg" alt="Foto 6"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="6" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto6.jpg" alt="Foto 6"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="7" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto7.jpg" alt="Foto 7"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="7" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto7.jpg" alt="Foto 7"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="8" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto8.jpg" alt="Foto 8"></div>
+          </div>
+        </button>
+        <button class="carta" data-par="8" aria-label="Carta virada para baixo">
+          <div class="carta-interna">
+            <div class="face verso">?</div>
+            <div class="face frente"><img src="img/foto8.jpg" alt="Foto 8"></div>
+          </div>
+        </button>
+      </div>
+
+
+      <div id="painel-2" class="placar placar-2">
+        <h2 class="placar-nome">Jogador 2</h2>
+        <p class="placar-pontos" id="pontos-2">0</p>
+      </div>
+
+    </section>
+
+    <section id="resultado" class="resultado" hidden>
+      <h2 id="resultado-texto">Jogador 1 venceu! (5 × 3)</h2>
+      <button id="btn-reiniciar" class="btn-reiniciar">Jogar novamente</button>
+    </section>
+
+  </main>
+
+  <!-- JavaScript: crie o arquivo script.js na mesma pasta -->
+  <script src="script.js"></script>
+</body>
+</html>
