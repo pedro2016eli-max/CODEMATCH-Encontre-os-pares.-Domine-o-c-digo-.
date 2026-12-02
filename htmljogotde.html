@@ -1,142 +1,230 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <title>Jogo da Memória para 2 Jogadores</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="inicio.css">
+    <title>CodeMatch - Jogo da Memória</title>
+
+    <link rel="stylesheet" href="inicio.css">
 </head>
 <body>
-  <main class="app">
 
-    <header class="topo">
-      <h1>Jogo da Memória</h1>
-    </header>
+    <main class="app">
 
-    <p id="mensagem-vez" class="mensagem-vez">Vez do Jogador 1</p>
+        <header class="topo">
+            <h1>CodeMatch</h1>
+            <p>Encontre os pares. Domine o código.</p>
+        </header>
 
-    <section class="jogo">
+        <p id="mensagem-vez" class="mensagem-vez">
+            Vez do Jogador 1
+        </p>
 
-      <div id="painel-1" class="placar placar-1 ativo">
-        <h2 class="placar-nome">Jogador 1</h2>
-        <p class="placar-pontos" id="pontos-1">0</p>
-      </div>
+        <section class="jogo">
 
-      
-      <div id="tabuleiro" class="tabuleiro">
-        <button class="carta" data-par="1" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/c_nitido.png" alt="Foto 1"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="1" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/c_nitido.png" alt="Foto 1"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="2" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/html5_nitido.png" alt="Foto 2"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="2" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/html5_nitido.png" alt="Foto 2"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="3" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto3.jpg" alt="Foto 3"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="3" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto3.jpg" alt="Foto 3"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="4" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto4.jpg" alt="Foto 4"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="4" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto4.jpg" alt="Foto 4"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="5" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto5.jpg" alt="Foto 5"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="5" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto5.jpg" alt="Foto 5"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="6" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto6.jpg" alt="Foto 6"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="6" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto6.jpg" alt="Foto 6"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="7" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto7.jpg" alt="Foto 7"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="7" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto7.jpg" alt="Foto 7"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="8" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto8.jpg" alt="Foto 8"></div>
-          </div>
-        </button>
-        <button class="carta" data-par="8" aria-label="Carta virada para baixo">
-          <div class="carta-interna">
-            <div class="face verso">?</div>
-            <div class="face frente"><img src="img/foto8.jpg" alt="Foto 8"></div>
-          </div>
-        </button>
-      </div>
+            <div id="painel-1" class="placar placar-1 ativo">
+                <h2 class="placar-nome">Jogador 1</h2>
+                <p class="placar-pontos" id="pontos-1">0</p>
+            </div>
 
+            <div id="tabuleiro" class="tabuleiro">
 
-      <div id="painel-2" class="placar placar-2">
-        <h2 class="placar-nome">Jogador 2</h2>
-        <p class="placar-pontos" id="pontos-2">0</p>
-      </div>
+                <!-- Linguagem C -->
 
-    </section>
+                <button class="carta" data-par="1" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/c_nitido.png" alt="Linguagem C">
+                        </div>
+                    </div>
+                </button>
 
-    <section id="resultado" class="resultado" hidden>
-      <h2 id="resultado-texto">Jogador 1 venceu! (5 × 3)</h2>
-      <button id="btn-reiniciar" class="btn-reiniciar">Jogar novamente</button>
-    </section>
+                <button class="carta" data-par="1" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/c_nitido.png" alt="Linguagem C">
+                        </div>
+                    </div>
+                </button>
 
-  </main>
+                <!-- HTML -->
 
-  <!-- JavaScript: crie o arquivo script.js na mesma pasta -->
-  <script src="script.js"></script>
+                <button class="carta" data-par="2" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/html5_nitido.png" alt="HTML">
+                        </div>
+                    </div>
+                </button>
+
+                <button class="carta" data-par="2" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/html5_nitido.png" alt="HTML">
+                        </div>
+                    </div>
+                </button>
+
+                <!-- C++ -->
+
+                <button class="carta" data-par="3" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/cpp_nitido.png" alt="C++">
+                        </div>
+                    </div>
+                </button>
+
+                <button class="carta" data-par="3" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/cpp_nitido.png" alt="C++">
+                        </div>
+                    </div>
+                </button>
+
+                <!-- CSS -->
+
+                <button class="carta" data-par="4" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/css3_nitido.png" alt="CSS">
+                        </div>
+                    </div>
+                </button>
+
+                <button class="carta" data-par="4" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/css3_nitido.png" alt="CSS">
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Java -->
+
+                <button class="carta" data-par="5" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/java_nitido.png" alt="Java">
+                        </div>
+                    </div>
+                </button>
+
+                <button class="carta" data-par="5" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/java_nitido.png" alt="Java">
+                        </div>
+                    </div>
+                </button>
+
+                <!-- JavaScript -->
+
+                <button class="carta" data-par="6" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/javascript_nitido.png" alt="JavaScript">
+                        </div>
+                    </div>
+                </button>
+
+                <button class="carta" data-par="6" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/javascript_nitido.png" alt="JavaScript">
+                        </div>
+                    </div>
+                </button>
+
+                <!-- PHP -->
+
+                <button class="carta" data-par="7" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/php_nitido.png" alt="PHP">
+                        </div>
+                    </div>
+                </button>
+
+                <button class="carta" data-par="7" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/php_nitido.png" alt="PHP">
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Python -->
+
+                <button class="carta" data-par="8" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/python_nitido.png" alt="Python">
+                        </div>
+                    </div>
+                </button>
+
+                <button class="carta" data-par="8" aria-label="Carta virada para baixo">
+                    <div class="carta-interna">
+                        <div class="face verso">?</div>
+                        <div class="face frente">
+                            <img src="Imagens/python_nitido.png" alt="Python">
+                        </div>
+                    </div>
+                </button>
+
+            </div>
+
+            <div id="painel-2" class="placar placar-2">
+                <h2 class="placar-nome">Jogador 2</h2>
+                <p class="placar-pontos" id="pontos-2">0</p>
+            </div>
+
+        </section>
+
+        <section id="resultado" class="resultado" hidden>
+
+            <h2 id="resultado-texto"></h2>
+
+            <button id="btn-reiniciar" class="btn-reiniciar">
+                Jogar novamente
+            </button>
+
+        </section>
+
+        <footer style="text-align: center; margin-top: 30px;">
+
+            <a href="index.html" class="btn-comecar">
+                Voltar ao início
+            </a>
+
+            <p class="rodape">
+                CodeMatch - Diversão e programação
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
